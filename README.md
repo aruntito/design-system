@@ -2,7 +2,7 @@
 
 Build a design system with tokens and shared components. Use when UI looks inconsistent across pages, starting a product UI, or fixing theme and branding drift. Covers tokens first; one shared header, footer, button, card, form set; light and dark from the same tokens; document usage with do and do-not examples beside each component. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
+Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
 ## Install
 
@@ -10,9 +10,7 @@ Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com
 npx skills add aruntito/design-system
 ```
 
-Or install the full kit: `npx skills add aruntito/skills --all`
-
-Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+Full kit: `npx skills add aruntito/skills --all`. Each AI installs through its own route, see [PORTABILITY.md](PORTABILITY.md).
 
 ## The skill, explained
 
@@ -47,7 +45,7 @@ Use design-system when UI looks inconsistent across pages, starting a product UI
 
 **Who:** Anyone doing this work with an AI agent, especially when UI looks inconsistent across pages, starting a product UI, or fixing theme and branding drift, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Tokens first: colour, type, spacing, radius, motion as named variables. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Tokens first: colour, type, spacing, radius, motion as named variables. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when UI looks inconsistent across pages, starting a product UI, or fixing theme and branding drift. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -68,22 +66,22 @@ Read it top to bottom. Each box in design system must leave evidence the next bo
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are UI looks inconsistent across pages, starting a product UI, or fixing theme and branding drift. A careful run:
 
-1. Tokens first: colour, type, spacing, radius, motion as named variables.
-2. One shared header, footer, button, card, form set; pages compose, never restyle.
-3. Light and dark from the same tokens; theme state cached and identical everywhere.
-4. Document usage with do and do-not examples beside each component.
-5. Fix at the shared layer; audit every route after a system change.
-6. Version the system; breaking token changes get migration notes.
+1. Tokens first: colour, type, spacing, radius, motion as named variables.. Evidence noted before moving on.
+2. One shared header, footer, button, card, form set; pages compose, never restyle.. Evidence noted before moving on.
+3. Light and dark from the same tokens; theme state cached and identical everywhere.. Evidence noted before moving on.
+4. Document usage with do and do-not examples beside each component.. Evidence noted before moving on.
+5. Fix at the shared layer; audit every route after a system change.. Evidence noted before moving on.
+6. Version the system; breaking token changes get migration notes.. Evidence noted before moving on.
 
-The output is the design system result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the design-system result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Never substitute designed brand assets with generic recreations.
-- Consistency is a feature users feel before they can name it.
-- Teach the reflex: tokens, shared components, fix at the layer.
+- Ignoring this rule: never substitute designed brand assets with generic recreations.
+- Ignoring this rule: consistency is a feature users feel before they can name it.
+- Ignoring this rule: teach the reflex: tokens, shared components, fix at the layer.
 
 ## Finish checklist
 
@@ -101,13 +99,13 @@ The output is the design system result plus its evidence trail: checked, changed
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 548 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 547 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for design system: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -132,9 +130,9 @@ You get at the end: the design system work finished, proof it was checked live, 
 
 ## Common mistakes
 
-- Never substitute designed brand assets with generic recreations.
-- Consistency is a feature users feel before they can name it.
-- Teach the reflex: tokens, shared components, fix at the layer.
+- Rushing past step 1 (tokens first: colour, type, spacing, radius, motion as named variables.) because the output already looks finished.
+- Rushing past step 2 (one shared header, footer, button, card, form set; pages compose, never restyle.) because the output already looks finished.
+- Rushing past step 3 (light and dark from the same tokens; theme state cached and identical everywhere.) because the output already looks finished.
 
 ## If it goes wrong
 
@@ -152,10 +150,6 @@ Stop before the damage spreads. For design-system, first protect what cannot be 
 
 Pair design-system with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
-## Complete kit
-
-This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
-
 ## License
 
-MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
+MIT. By Arun Dharavath, Founder and CEO of TITORA.
